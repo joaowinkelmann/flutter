@@ -13,8 +13,11 @@ class MyApp extends StatelessWidget {
       title: 'Login App',
       theme: ThemeData(
         primarySwatch: Colors.blue,
+        colorScheme: const ColorScheme.dark(
+          background: Color.fromARGB(255, 46, 39, 39)
+        )
       ),
-      home: LoginPage(),
+      home: const LoginPage(),
       routes: {
         HomePage.routeName: (context) => const HomePage(),
       },
